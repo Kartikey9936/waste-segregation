@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+#model weights
+*.pth
+# Dataset
+RealWaste/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
